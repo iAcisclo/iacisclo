@@ -1,9 +1,7 @@
 <h1 align="left">Hi 👋, I'm Ignacio Acisclo</h1>
 <h3 align="left">A passionate iOS developer from Spain</h3>
 
-- 💼 I’m currently working on [Autentia](https://www.autentia.com)
-
-- 👨‍💻 All of my projects are available at [iacisclo.github.io](https://iacisclo.github.io)
+- 💼 I’m currently working on [NextDigital](https://www.nextdigital.es)
 
 ## Skills:
 [![iOS](https://img.shields.io/badge/iOS-999999?style=for-the-badge&logo=apple&logoColor=white&labelColor=101010)]()
